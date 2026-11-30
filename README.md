@@ -2,6 +2,19 @@
 
 This project generates PDF score sheets from an Excel `.xlsx` spreadsheet.
 
+## TL;DR
+
+- **What it is:** generates PDF shooting score sheets (*súmulas*) from an Excel spreadsheet (`provas.xlsx`).
+- **Command line:**
+  ```bash
+  git clone https://github.com/jpfranca-br/score_sheet.git && cd score_sheet
+  python3 -m venv .venv && source .venv/bin/activate   # Windows: py -m venv .venv; .\.venv\Scripts\Activate.ps1
+  pip install -r requirements.txt
+  python gerar_sumulas.py          # reads provas.xlsx, writes sumulas.pdf
+  ```
+- **Web page:** `pip install -r requirements-web.txt && python app_web.py`, then open `http://127.0.0.1:8000`.
+- **On a server:** see [DEPLOY.md](DEPLOY.md).
+
 ## Download the project
 
 On Windows, macOS, or Linux, install Git and run:
